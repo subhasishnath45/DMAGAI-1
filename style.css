@@ -14,3 +14,10 @@ header {
      background: #dddddd;
      font-size: 1.2rem;
 }
+
+footer {
+     text-align: center;
+     background: #454545;
+     font-size: 1.2rem;
+     color: #ffffff;
+}
